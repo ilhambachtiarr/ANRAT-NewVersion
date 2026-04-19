@@ -50,7 +50,7 @@ ANRAT/
 
 ### 1. Clone Repository
 ```bash
-https://github.com/ilhambachtiarr/ANRAT-NewVersion.git
+git clone https://github.com/ilhambachtiarr/ANRAT-NewVersion.git
 cd ANRAT-NewVersion
 ```
 
