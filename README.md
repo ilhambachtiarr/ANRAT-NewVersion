@@ -51,7 +51,7 @@ ANRAT/
 ### 1. Clone Repository
 ```bash
 https://github.com/ilhambachtiarr/ANRAT-NewVersion.git
-cd ANRAT
+cd ANRAT-NewVersion
 ```
 
 ### 2. Jalankan C2 Server
