@@ -6,7 +6,7 @@ import android.content.Context;
 import android.content.Intent;
 import android.content.SharedPreferences;
 import android.content.pm.PackageManager;
-import android.support.v4.content.ContextCompat;
+import androidx.core.content.ContextCompat;
 import android.widget.Toast;
 
 public class MyReceiver extends BroadcastReceiver {
@@ -15,13 +15,21 @@ public class MyReceiver extends BroadcastReceiver {
 
     @Override
     public void onReceive(Context context, Intent intent) {
-        Intent serviceIntent = new Intent(context, MainService.class);
-        ContextCompat.startForegroundService(context, serviceIntent);
+        try {
+            Intent serviceIntent = new Intent(context, MainService.class);
+            ContextCompat.startForegroundService(context, serviceIntent);
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
 
 //        Toast.makeText(context,intent.getAction(),Toast.LENGTH_LONG).show();
 
         if (Intent.ACTION_BOOT_COMPLETED.equals(intent.getAction())) {
-            MainService.startService(context);
+            try {
+                MainService.startService(context);
+            } catch (Exception e) {
+                e.printStackTrace();
+            }
         }
 
         if (intent.getAction().equalsIgnoreCase(Intent.ACTION_NEW_OUTGOING_CALL)){

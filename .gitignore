@@ -1,8 +1,34 @@
-#directories
-bower_components
-node_modules
-dist
-
-#files
+# ===== NODE.JS / SERVER =====
+node_modules/
+dist/
+npm-debug.log*
 *.tgz
 *.log
+
+# ===== ANDROID CLIENT =====
+# Build outputs
+ANRAT-client/build/
+ANRAT-client/app/build/
+ANRAT-client/.gradle/
+ANRAT-client/local.properties
+
+# Android Studio / IntelliJ
+ANRAT-client/.idea/
+ANRAT-client/*.iml
+ANRAT-client/**/*.iml
+ANRAT-client/.project
+ANRAT-client/.settings/
+ANRAT-client/.classpath
+ANRAT-client/captures/
+
+# Keystore / sensitive files
+*.jks
+*.keystore
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VSCode
+.vscode/
